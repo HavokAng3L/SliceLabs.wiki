@@ -9,11 +9,11 @@ RESTful API stands for Representational State Transfer API and is a set of rules
 You can read more about RESTful APIs here: https://konghq.com/blog/learning-center/what-is-restful-api
 
 We will be covering HTTP Methods as they are used for RESTful API communication.
-GET - Retrieve data from a source
-POST - Create data for a source to store
-PUT - Replace existing data from a source
-PATCH - Update some data from a source
-DELETE - Remove data from a source
+* GET - Retrieve data from a source
+* POST - Create data for a source to store
+* PUT - Replace existing data from a source
+* PATCH - Update some data from a source
+* DELETE - Remove data from a source
 
 ## Request & Response
 At the foundation of HTTP communication, and other forms of API communication, a request sent to one device is followed by a response back to the sending device.
