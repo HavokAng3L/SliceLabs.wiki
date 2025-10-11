@@ -57,10 +57,10 @@ User Endpoints:
 * **/users/[userID]/orders/[orderID]** - returns a specific order from a specific user
 
 Order Endpoints:
-**/orders** - returns all orders made on the app
-**/orders/[orderID]** - returns a specific order
+* **/orders** - returns all orders made on the app
+* **/orders/[orderID]** - returns a specific order
 
 Pizza Endpoints:
-**/pizza/crust** - returns all crust in stock
-**/pizza/sauce** - returns all sauce in stock
-**/pizza/toppings** - returns all toppings in stock
+* **/pizza/crust** - returns all crust in stock
+* **/pizza/sauce** - returns all sauce in stock
+* **/pizza/toppings** - returns all toppings in stock
