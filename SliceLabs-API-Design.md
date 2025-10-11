@@ -30,7 +30,7 @@ The server that the client accesses can return a status code, indicating the res
 
 ## Design Best Practices
 1. Use nouns for resource names
-  * /posts/12 NOT /getPosts
+> * /posts/12 NOT /getPosts
 2. Use plural nouns for collections
 3. Use HTTP Methods CORRECTLY
 4. Use consistent naming
