@@ -50,11 +50,11 @@ The Pizza can contain ingredients and amounts.
 ## RESTful API Design
 
 User Endpoints:
-**/users** - return all users registered on the app
-**/users/[userID]** return a specific user registered on the app
-**/users/[userID]/[name/location/contact]** - return the name, location or contact of the user (written like this to make the page compact.
-**/users/[userID]/orders** - returns all orders that were from a specific user
-**/users/[userID]/orders/[orderID]** - returns a specific order from a specific user
+* **/users** - return all users registered on the app
+* **/users/[userID]** return a specific user registered on the app
+* **/users/[userID]/[name/location/contact]** - return the name, location or contact of the user (written like this to make the page compact.
+* **/users/[userID]/orders** - returns all orders that were from a specific user
+* **/users/[userID]/orders/[orderID]** - returns a specific order from a specific user
 
 Order Endpoints:
 **/orders** - returns all orders made on the app
